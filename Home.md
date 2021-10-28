@@ -5,6 +5,8 @@ Welcome to the Benjamin's wiki!
 This is our agile project, our group is group(no.5)
 * Benjamin
 * Abigale
+* Deven
+* Will
 
 ## Stakeholder register
 
