@@ -1,0 +1,30 @@
+Welcome to the Benjamin's wiki!
+
+
+## Introduction
+This is our agile project, our group is group(no.5)
+* Benjamin
+* Abigale
+
+## Stakeholder register
+
+
+## Persona
+
+
+
+## Resource list
+
+|Deliverables|Resource name|Amount of resources|cost|
+|--|--|--|--|
+|  Task|Description	  |
+|1.0 Planning|Team member meeting | 2 hours x 50$ |100$
+
+
+# Meeting reports
+
+
+#Gant chart
+
+[Gant chart](https://easyupload.io/6som
+[Gant chart2](https://ufile.io/4r4jg1pc)
