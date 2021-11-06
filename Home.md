@@ -35,3 +35,4 @@ This is our agile project, our group is group(no.5)
 
 
 ## Risk register
+[Risk register](https://github.com/LLLxxxppp/Benjamin/blob/main/risk_register.docx)
