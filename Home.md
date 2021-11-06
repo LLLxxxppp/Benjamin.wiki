@@ -28,7 +28,7 @@ This is our agile project, our group is group(no.5)
 
 #Gant chart
 
-[Gant chart](https://easyupload.io/6som
+[Gant chart](https://easyupload.io/6som)
 
 [Gant chart2](https://ufile.io/4r4jg1pc)
 
