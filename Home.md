@@ -23,7 +23,7 @@ This is our agile project, our group is group(no.5)
 |1.0 Planning|Team member meeting | 2 hours x 50$ |100$
 
 
-# Meeting reports
+## Meeting reports
 
 
 #Gant chart
@@ -33,4 +33,4 @@ This is our agile project, our group is group(no.5)
 
 
 
-#Risk register
+## Risk register
